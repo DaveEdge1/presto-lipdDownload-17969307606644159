@@ -1,0 +1,106 @@
+{
+  "groups": [
+    {
+      "groupId": 0,
+      "records": [
+        {
+          "tsid": "NAm_1852",
+          "dataSetName": "NAm-FrenchGlacier.Colenutt.1995",
+          "decision": "keep"
+        },
+        {
+          "tsid": "NAm_2044",
+          "dataSetName": "NAm-SunshineMeadows.Colenutt.1995",
+          "decision": "keep"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "schema": 2,
+  "dedup": {
+    "method": {
+      "recipesCommit": "3b84ee77ebfda1298adc35f5f5fc7d9629693f21",
+      "options": {
+        "max_km": 8,
+        "min_overlap": 10,
+        "r": 0.9,
+        "r_alone": 0.98,
+        "rmse": 0.1,
+        "annual_max_resolution": 1.5,
+        "subset_frac": 0.9,
+        "complement_frac": 0.5,
+        "priority": [
+          "Pages2kTemperature",
+          "iso2k",
+          "CoralHydro2k"
+        ],
+        "update_pattern": "recollect|re-collect|update",
+        "prefer": "data",
+        "version_r": 0.8,
+        "version_km": 50,
+        "same_tol": 0.02,
+        "ignore_compilations": "test|^PReSto",
+        "cross_same_frac": 0.8
+      },
+      "preferUnits": [],
+      "preferAnnual": false,
+      "curatedPool": "cfr_annual",
+      "curatedInSelection": 172,
+      "window": null,
+      "thresholds": {
+        "max_km": 8,
+        "r": 0.9,
+        "rmse": 0.1,
+        "version_km": 50,
+        "version_r": 0.8
+      },
+      "thresholdsChanged": []
+    },
+    "ranAt": "2026-12-10T19:26:44.052Z",
+    "counts": {
+      "records": 179,
+      "removed": 1,
+      "groups": 1,
+      "review": 0
+    },
+    "records": [
+      {
+        "tsid": "Arc_029",
+        "rule": "within-dataset",
+        "reason": "Another record of the same dataset, proxy and season was kept (the curated copy, then the primary time series, then the one with more data).",
+        "removedByRule": true,
+        "kept": false
+      }
+    ],
+    "pairs": [
+      {
+        "TSid1": "NAm_1852",
+        "TSid2": "NAm_2044",
+        "keep1": true,
+        "keep2": true,
+        "decision_type": "AUTO",
+        "source": "PReSto CRE 2026-12-10",
+        "note": "A curator already decided this pair (PReSto review 2026-10-12).",
+        "rule": "prior",
+        "tier": "prior",
+        "decidedBy": "rule",
+        "reason": "A curator already decided this pair (PReSto review 2026-10-12).",
+        "suggestedKeep1": true,
+        "suggestedKeep2": true,
+        "groupId": 0,
+        "km": 48.369516631128796,
+        "n": 547,
+        "r": 0.7605035647875105,
+        "r_diff": 0.8546333838675022,
+        "rmse": 0.24638126472018693,
+        "rmse_diff": 0.5387028437066428,
+        "overlap_frac": 1,
+        "same_doi": true,
+        "shared_compilation": true
+      }
+    ],
+    "missingValues": [],
+    "notInMetadata": []
+  }
+}

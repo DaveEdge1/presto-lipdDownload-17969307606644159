@@ -1,0 +1,2 @@
+"TSid1","TSid2","keep1","keep2","decision_type","source","note","rule","km","n","r","r_diff","rmse","rmse_diff"
+"NAm_1852","NAm_2044",TRUE,TRUE,"AUTO","PReSto CRE 2026-12-10","A curator already decided this pair (PReSto review 2026-10-12).","prior",48.369516631128796,547,0.7605035647875105,0.8546333838675022,0.24638126472018693,0.5387028437066428
